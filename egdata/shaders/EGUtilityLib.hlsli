@@ -1,4 +1,4 @@
-// (c) 2020 Beem Media. All rights reserved.
+// (c) 2020 Beem Media.
 
 void EG_SelectAnimFrame( out float2 OutCoord , in float2 InCoord , in uint SelectedFrame , in const uint SPRITE_COLUMNS , in const uint SPRITE_ROWS )
 {

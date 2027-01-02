@@ -1,6 +1,6 @@
 # Emergence Engine (EG)
 
-Emergence Engine Technology (c) 2025 Beem Media. All rights reserved.
+Emergence Engine Technology (c) 2025 Beem Media.
 
 This is the core for the Emergence Engine. This is not buildable by itself. It
 should be included as part of another project (for example see the "core"

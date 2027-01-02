@@ -1,4 +1,4 @@
-// (c) 2025 Beem Media. All rights reserved.
+// (c) 2025 Beem Media.
 
 #include "EGBpPhysBody.h"
 #include "EGPhysBodyDef.h"

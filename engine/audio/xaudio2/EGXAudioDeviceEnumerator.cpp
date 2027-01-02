@@ -1,4 +1,4 @@
-// (c) 2020 Beem Media. All Rights Reserved.
+// (c) 2020 Beem Media.
 
 #include "EGXAudioDeviceEnumerator.h"
 #include "EGXAudioDevice.h"

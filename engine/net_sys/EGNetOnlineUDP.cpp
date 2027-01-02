@@ -1,4 +1,4 @@
-// (c) 2015 Beem Media. All Rights Reserved.
+// (c) 2015 Beem Media.
 
 #include "EGNetOnline.h"
 #if WITH_NET_COMS

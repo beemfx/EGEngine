@@ -1,4 +1,4 @@
-// (c) 2015 Beem Media. All Rights Reserved.
+// (c) 2015 Beem Media.
 
 #include "EGInputButtons.h"
 #include "EGDebugText.h"

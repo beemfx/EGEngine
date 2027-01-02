@@ -1,4 +1,4 @@
-// (c) 2020 Beem Media. All Rights Reserved.
+// (c) 2020 Beem Media.
 
 #include "EGMake_GenerateBuildInfo.h"
 #include "EGWnd.h"

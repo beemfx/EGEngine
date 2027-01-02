@@ -1,4 +1,4 @@
-// (c) 2025 Beem Media. All rights reserved.
+// (c) 2025 Beem Media.
 
 #include "EGBpPhysSim.h"
 #include "EGGameMap.h"

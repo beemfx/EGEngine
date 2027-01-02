@@ -1,4 +1,4 @@
-// (c) 2014 Beem Media. All Rights Reserved.
+// (c) 2014 Beem Media.
 
 #include "EGPlatform.h"
 #include "EGSettings2Types.h"

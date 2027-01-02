@@ -1,4 +1,4 @@
-// (c) 2020 Beem Media. All Rights Reserved.
+// (c) 2020 Beem Media.
 
 /*
 A few notes: If the grid is scrolling up and down then the indexes read like

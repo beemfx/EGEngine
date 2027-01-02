@@ -1,4 +1,4 @@
-// (c) 2020 Beem Media. All rights reserved.
+// (c) 2020 Beem Media.
 
 #pragma once
 

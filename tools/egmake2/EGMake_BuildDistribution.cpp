@@ -1,4 +1,4 @@
-// (c) 2019 Beem Media. All Rights Reserved.
+// (c) 2019 Beem Media.
 
 #include "EGMake_BuildDistribution.h"
 #include "EGEdUtility.h"

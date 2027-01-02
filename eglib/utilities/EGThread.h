@@ -1,4 +1,4 @@
-// (c) 2011 Beem Media. All Rights Reserved.
+// (c) 2011 Beem Media.
 /******************************************************************************
 File: Thread.h
 Class: EGThread

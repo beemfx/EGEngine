@@ -37,7 +37,7 @@ SOFTWARE.
 
 ## TexView3.exe
 * Developer: Beem Media
-* License: (c) 2012 Beem Media. All rights reserved. Subject to the same license
+* License: (c) 2012 Beem Media. Subject to the same license
 as this release of Emergence Engine Technology.
 * Notes: https://github.com/beemfx/Beem.Media/tree/master/tools/img_lib/TexView3
 

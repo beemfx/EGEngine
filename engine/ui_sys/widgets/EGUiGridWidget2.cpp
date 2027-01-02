@@ -1,4 +1,4 @@
-// (c) 2020 Beem Media. All rights reserved.
+// (c) 2020 Beem Media.
 
 #include "EGUiGridWidget2.h"
 #include "EGUiScrollbarWidget.h"
